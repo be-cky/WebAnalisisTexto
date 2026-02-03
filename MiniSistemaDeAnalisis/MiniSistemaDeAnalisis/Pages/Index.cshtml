@@ -1,0 +1,295 @@
+﻿@page
+@model IndexModel
+
+@{
+    ViewData["Title"] = "Home page";
+}
+
+
+<div class="container p-5 text-center">
+
+    <div class="text-center mb-2"">
+        <h1>Sistema de análisis</h1>
+        <p class="text-muted mb-0">Introduce un texto para ver un análisis completo</p>
+        <!-- <p>Learn about <a href="https://learn.microsoft.com/aspnet/core">building Web apps with ASP.NET Core</a>.</p>-->
+    </div>
+    
+   
+    </br>
+
+    <div class="card shadow-sm border-0 rounded-4 mx-5">
+        <div class="card-body p-4 p-md-5">
+
+            <h5 class="card-title">Introduce el texto</h5>
+            <form method="post" class="row g-3">
+                <textarea 
+                       class="form-control"
+                       name="TextoAAnalizar"
+                       id="idtext"
+                       rows="5"
+                       placeholder="Pega el texto aquí..." /> @Model.TextoAnalizar</textarea>
+
+                <div class="col-12 gap-2">
+                    <button class="btn btn-primary type="submit" value="submit" asp-page-handler="Submit"> Analizar </button>
+                    
+                </div>
+            </form>
+           
+        </div>
+    </div>
+
+    
+    </br>
+    </br>
+    </br>
+
+    <div class="card shadow-sm border-0 rounded-4 h-100 mx-5 ">
+        <div class="card-body p-4">
+            <div class="align-items-center justify-content-between">
+                <div>
+                    <h2 class="text-muted ">Número total de palabras</h2>
+                    <div class="display-3 fw-bold ">@Model.NumeroTotalPalabras</div>
+                </div>
+             
+            </div>
+            <p class="text-muted mb-0 small">
+                (Cadenas separadas por espacios)
+            </p>
+        </div>
+    </div>
+   
+
+    </br>
+    </br>
+    </br>
+
+
+    <div class="card shadow-sm border-0 rounded-4 h-100 mx-5 ">
+        <div class="card-body p-4">
+            <div class="align-items-center justify-content-between">
+                <div>
+                    <h2 class="text-muted ">Número total de caracteres</h2>
+                    <div class="display-3 fw-bold ">@Model.NumeroTotalCaracteres</div>
+                </div>
+
+            </div>
+            <p class="text-muted mb-0 small">
+              
+            </p>
+        </div>
+    </div>
+
+
+    </br>
+    </br>
+    </br>
+
+
+    <div class="card shadow-sm border-0 rounded-4 h-100 mx-5 mt-8">
+        <div class="card-body p-4">
+            <div class="align-items-center justify-content-between">
+                <div>
+                    <h2 class="text-muted ">Palabras más frecuentes:</h2>
+                    <div class="table-responsive">
+                        <table class="table table-striped table-hover align-middle mb-0">
+                            <thead>
+                                <tr>
+                                    <th style="width:70%">Palabra</th>
+                                    <th style="width:30%"> Frecuencia</th>
+                                </tr>
+                            </thead>
+                            <tbody>
+                                @foreach (var palabra in Model.PalabrasMasFrecuentes)
+                                {
+                                    <tr>
+                                        <td>@palabra.Palabra</td>
+                                        <td>@palabra.Frecuencia</td>
+                                    </tr>
+                                }
+                            </tbody>
+                        </table>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        </br>
+        </br>
+        </br>
+
+
+        @{
+            <div class="col-12">
+                <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+                <div class="mx-auto" style="max-width: 520px;">
+                    <canvas id="myChart" width="400" height="200"></canvas>
+                </div>
+                <script>
+
+                        const etiquetas = @Html.Raw(Model.Etiquetas);
+                        const valores = @Html.Raw(Model.Valores);
+
+                    const ctx = document.getElementById('myChart').getContext('2d');
+                    const myLineChart = new Chart(ctx, {
+                            type: 'doughnut',
+                        data: {
+                        labels: etiquetas,
+                        datasets: [{
+
+                            data: valores,
+
+                        }]
+                        },
+                        options: {
+                            responsive: true,
+                            plugins: {
+                                legend: {
+                                    position: 'top'
+                                },
+                                tooltip: {
+                                    callbacks: {
+                                        label: function(tooltipItem) {
+                                            return `Cantidad: ${tooltipItem.raw}`;
+                                        }
+                                }
+                            }
+                        }
+                        }
+                    });
+                </script>
+
+            </div>
+
+        }
+
+    </div>
+
+    </br>
+    </br>
+    </br>
+ 
+    </br>
+    </br>
+    </br>
+
+    <div class="card shadow-sm border-0 rounded-4 h-100">
+        <div class="card-body p-4">
+            <div class="align-items-center justify-content-between">
+                <div>
+                    <h2 class="text-muted ">Número total de letras:</h2>
+                    <div class="display-3 fw-bold "> @Model.NumeroLetrasTotal</div>
+                </div>
+
+            </div>
+            <p class="text-muted mb-0 small">
+                (Caracteres alfabéticos)
+            </p>
+        </div>
+    </div>
+
+    </br>
+    </br>
+    </br>
+
+    <div class="card shadow-sm border-0 rounded-4 h-100 mx-5 mt-8">
+        <div class="card-body p-4">
+            <div class="align-items-center justify-content-between">
+                <div>
+                    <h2 class="text-muted ">Conteo por letra:</h2>
+                    <div class="table-responsive">
+                        <table class="table table-striped table-hover align-middle mb-0">
+                            <thead>
+                                <tr>
+                                    <th style="width:70%">Letra</th>
+                                    <th style="width:30%"> Frecuencia</th>
+                                </tr>
+                            </thead>
+                            <tbody>
+                                @foreach (var c in Model.ConteoLetras)
+                                {
+                                    <tr>
+                                        <td>@c.Letra</td>
+                                        <td>@c.Frecuencia</td>
+                                    </tr>
+                                }
+                            </tbody>
+                        </table>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        </br>
+        </br>
+        </br>
+
+
+        @{
+            <div class="col-12">
+                <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+                <div class="mx-auto" style="max-width: 1520px;">
+                    <canvas id="myChart2" width="400" height="200"></canvas>
+                </div>
+                <script>
+
+                        const etiquetas2 = @Html.Raw(Model.EtiquetasLetras);
+                        const valores2 = @Html.Raw(Model.ValoresLetras);
+
+                    const ctx2 = document.getElementById('myChart2').getContext('2d');
+                    const myLineChart2 = new Chart(ctx2, {
+                            type: 'bar',
+                        data: {
+                        labels: etiquetas2,
+                        datasets: [{
+                            label: 'Frecuencia',
+                            data: valores2,
+
+                        }]
+                        },
+                        options: {
+                            responsive: true,
+                            plugins: {
+                                legend: {
+                                    position: 'top'
+                                },
+                                tooltip: {
+                                    callbacks: {
+                                        label: function(tooltipItem) {
+                                            return `Cantidad: ${tooltipItem.raw}`;
+                                        }
+                                }
+                            }
+                        }
+                        }
+                    });
+                </script>
+
+            </div>
+
+        }
+
+    </div>
+
+    </br>
+    </br>
+    </br>
+
+    <div class="card shadow-sm border-0 rounded-4 h-100">
+        <div class="card-body p-4">
+            <div class="align-items-center justify-content-between">
+                <div>
+                    <h2 class="text-muted ">Longitud media de las palabras:</h2>
+                    <div class="display-3 fw-bold "> @Model.LongitudMediaPalabras</div>
+                </div>
+
+            </div>
+            <p class="text-muted mb-0 small">
+                
+            </p>
+        </div>
+    </div>
+
+    
+    
+
+</div>

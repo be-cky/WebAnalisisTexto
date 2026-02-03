@@ -1,0 +1,71 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Prueba_T\u00E9cnica\\source\\repos\\RebecaFernandez\\MiniSistemaDeAnalisis\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{0E3B7B26-9865-04E9-E5E6-42F76CD85CD3}|MiniSistemaDeAnalisis\\MiniSistemaDeAnalisis.csproj|c:\\users\\prueba_t\u00E9cnica\\source\\repos\\rebecafernandez\\minisistemadeanalisis\\minisistemadeanalisis\\pages\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{0E3B7B26-9865-04E9-E5E6-42F76CD85CD3}|MiniSistemaDeAnalisis\\MiniSistemaDeAnalisis.csproj|solutionrelative:minisistemadeanalisis\\pages\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0E3B7B26-9865-04E9-E5E6-42F76CD85CD3}|MiniSistemaDeAnalisis\\MiniSistemaDeAnalisis.csproj|c:\\users\\prueba_t\u00E9cnica\\source\\repos\\rebecafernandez\\minisistemadeanalisis\\minisistemadeanalisis\\models\\texto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0E3B7B26-9865-04E9-E5E6-42F76CD85CD3}|MiniSistemaDeAnalisis\\MiniSistemaDeAnalisis.csproj|solutionrelative:minisistemadeanalisis\\models\\texto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0E3B7B26-9865-04E9-E5E6-42F76CD85CD3}|MiniSistemaDeAnalisis\\MiniSistemaDeAnalisis.csproj|c:\\users\\prueba_t\u00E9cnica\\source\\repos\\rebecafernandez\\minisistemadeanalisis\\minisistemadeanalisis\\pages\\index.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0E3B7B26-9865-04E9-E5E6-42F76CD85CD3}|MiniSistemaDeAnalisis\\MiniSistemaDeAnalisis.csproj|solutionrelative:minisistemadeanalisis\\pages\\index.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 112,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\Prueba_T\u00E9cnica\\source\\repos\\RebecaFernandez\\MiniSistemaDeAnalisis\\MiniSistemaDeAnalisis\\Pages\\Index.cshtml",
+              "RelativeDocumentMoniker": "MiniSistemaDeAnalisis\\Pages\\Index.cshtml",
+              "ToolTip": "C:\\Users\\Prueba_T\u00E9cnica\\source\\repos\\RebecaFernandez\\MiniSistemaDeAnalisis\\MiniSistemaDeAnalisis\\Pages\\Index.cshtml",
+              "RelativeToolTip": "MiniSistemaDeAnalisis\\Pages\\Index.cshtml",
+              "ViewState": "AgIAADkAAAAAAAAAAADwv0wAAAAOAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-02-02T14:34:29.937Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Index.cshtml.cs",
+              "DocumentMoniker": "C:\\Users\\Prueba_T\u00E9cnica\\source\\repos\\RebecaFernandez\\MiniSistemaDeAnalisis\\MiniSistemaDeAnalisis\\Pages\\Index.cshtml.cs",
+              "RelativeDocumentMoniker": "MiniSistemaDeAnalisis\\Pages\\Index.cshtml.cs",
+              "ToolTip": "C:\\Users\\Prueba_T\u00E9cnica\\source\\repos\\RebecaFernandez\\MiniSistemaDeAnalisis\\MiniSistemaDeAnalisis\\Pages\\Index.cshtml.cs",
+              "RelativeToolTip": "MiniSistemaDeAnalisis\\Pages\\Index.cshtml.cs",
+              "ViewState": "AgIAACoAAAAAAAAAAAAUwEIAAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-02T13:03:21.448Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Texto.cs",
+              "DocumentMoniker": "C:\\Users\\Prueba_T\u00E9cnica\\source\\repos\\RebecaFernandez\\MiniSistemaDeAnalisis\\MiniSistemaDeAnalisis\\Models\\Texto.cs",
+              "RelativeDocumentMoniker": "MiniSistemaDeAnalisis\\Models\\Texto.cs",
+              "ToolTip": "C:\\Users\\Prueba_T\u00E9cnica\\source\\repos\\RebecaFernandez\\MiniSistemaDeAnalisis\\MiniSistemaDeAnalisis\\Models\\Texto.cs",
+              "RelativeToolTip": "MiniSistemaDeAnalisis\\Models\\Texto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-02T09:56:24.264Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
